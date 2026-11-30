@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects in JavaScript</title>
+</head>
+<body>
+    <script>
+
+        var myContact =  {
+            name: "Riya Sharma",
+            phone: "98765-43210",
+            school: "Sunrise Academy",
+            city: "Mumbai"
+        };
+
+        var nameE1 = document.getElementById("name");
+        var phoneE1 = document.getElementById("phone");
+
+        nameE1.textContent = myContact.name;
+        phoneE1.textContent = myContact.phone;
+
+        var schoolE1 = document.getElementById("school");
+        var cityE1 = document.getElementById("city");
+
+        schoolE1 = myContact["school"];
+        cityE1 = myContact["city"];
+    </script>
+</body>
+</html>
