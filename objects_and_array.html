@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects and Arrays in JavaScript</title>
+</head>
+<body style="background-color:rgb(214, 214, 248)">
+    <center>
+        <h2 style="color:rgb(27, 15, 88)">My Profile and My Favourite Colours</h2>
+        <p id="name"></p>
+        <p id="city"></p>
+        <p style="color:green" id="favcolor"></p>
+        <p id="age"></p>
+        <p style="color:blue" id="before"></p>
+        <p style="color:red" id="after"></p>
+        <script>
+            var student = {
+                name: "Aarusan",
+                age: 14,
+                city: "London",
+            };
+            var colors = ["red", " blue", " green"];
+        document.getElementById("name").innerHTML = "Name: " + student.name+ "<br>" + "City: " + student.city + "<br>" + "Age: " + student.age;
+        document.getElementById("favcolor").innerHTML = "My favourite color is " + colors[2];
+        document.getElementById("before").innerHTML = "Before pop(): "+colors;
+        colors.pop();
+        document.getElementById("after").innerHTML = "After pop(): " +colors;
+        </script>
+    </center>
+</body>
+</html>
